@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Breathe Restaurant and Lounge - Luxury dining and nightlife in Independence Layout, Enugu. Dine-in, takeaway, delivery. Open until 2AM." />
+  <meta name="keywords" content="restaurant Enugu, lounge Enugu, Independence Layout restaurant, nightlife Enugu, food delivery Enugu" />
+  <title>Breathe Restaurant & Lounge | Independence Layout, Enugu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-breathe">Breathe</span>
+        <span class="logo-sub">Restaurant & Lounge</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="tel:09072539283" class="nav-cta">Reserve Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">⭐ 4.3 Rating · Open Until 2AM</div>
+      <h1 class="hero-title">
+        Experience Great<br/>
+        <em>Food, Drinks</em><br/>
+        & Atmosphere
+      </h1>
+      <p class="hero-subtitle">Relax and unwind at Breathe Restaurant and Lounge in Independence Layout, Enugu.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">Reserve a Table</a>
+        <a href="#menu" class="btn-outline">View Menu</a>
+        <a href="tel:09072539283" class="btn-ghost">📞 Call Now</a>
+      </div>
+      <div class="hero-highlights">
+        <div class="highlight"><span class="h-icon">🍽️</span><span>Restaurant & Lounge</span></div>
+        <div class="highlight"><span class="h-icon">🕑</span><span>Open Until 2AM</span></div>
+        <div class="highlight"><span class="h-icon">🚗</span><span>Takeaway & Delivery</span></div>
+        <div class="highlight"><span class="h-icon">⭐</span><span>4.3 Stars</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-img-card about-img-1">
+            <div class="img-placeholder" style="background: linear-gradient(135deg, #1a1a0e 0%, #2d2d1a 50%, #1a1a0e 100%);">
+              <div class="img-overlay-text">🍸</div>
+            </div>
+          </div>
+          <div class="about-img-card about-img-2">
+            <div class="img-placeholder" style="background: linear-gradient(135deg, #0e1a0e 0%, #1a2d1a 50%, #0e1a0e 100%);">
+              <div class="img-overlay-text">🍽️</div>
+            </div>
+          </div>
+          <div class="about-stat">
+            <span class="stat-num">4.3★</span>
+            <span class="stat-label">34 Reviews</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-tag">About Us</div>
+          <h2 class="section-title">Welcome to<br/><em>Breathe</em> Restaurant<br/>and Lounge</h2>
+          <p>Breathe Restaurant and Lounge offers a beautiful ambience where guests can enjoy delicious meals, refreshing cocktails, and relaxing music.</p>
+          <p>Located in Independence Layout, Enugu, it's the perfect place to unwind with friends, enjoy great food, and experience a vibrant nightlife atmosphere.</p>
+          <div class="about-features">
+            <div class="feature-item"><span class="feat-icon">🌿</span><span>Relaxing Outdoor Lounge</span></div>
+            <div class="feature-item"><span class="feat-icon">🎵</span><span>Live Music & Ambience</span></div>
+            <div class="feature-item"><span class="feat-icon">🍹</span><span>Cocktails & Premium Drinks</span></div>
+            <div class="feature-item"><span class="feat-icon">🏆</span><span>Award-Worthy Experience</span></div>
+          </div>
+          <a href="#contact" class="btn-primary">Make a Reservation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU HIGHLIGHTS -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">Our Menu</div>
+        <h2 class="section-title">Signature <em>Delights</em></h2>
+        <p class="section-desc">Handcrafted cocktails, flavorful meals, and refreshing beverages</p>
+      </div>
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="drinks">Drinks</button>
+        <button class="tab-btn" data-tab="food">Food</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <!-- Drinks -->
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-img" style="background: linear-gradient(135deg, #1a3a2a, #2d5a3a);">
+            <span class="menu-emoji">🍹</span>
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Signature</span>
+            <h3>Mojito</h3>
+            <p>Fresh mint, lime, rum & soda water — refreshingly perfect</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-img" style="background: linear-gradient(135deg, #3a1a1a, #5a2a2a);">
+            <span class="menu-emoji">🍸</span>
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Popular</span>
+            <h3>Cranberry Martini</h3>
+            <p>A classic blend of vodka, triple sec and cranberry juice</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-img" style="background: linear-gradient(135deg, #3a2a1a, #5a3a1a);">
+            <span class="menu-emoji">🍵</span>
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Warm</span>
+            <h3>Arabian Tea</h3>
+            <p>Exotic spiced tea blend, aromatic and soothing</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-img" style="background: linear-gradient(135deg, #1a3a1a, #2a5a2a);">
+            <span class="menu-emoji">🍵</span>
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Healthy</span>
+            <h3>Green Tea</h3>
+            <p>Premium green tea, light and refreshing</p>
+          </div>
+        </div>
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-img" style="background: linear-gradient(135deg, #3a2a3a, #5a3a5a);">
+            <span class="menu-emoji">🥤</span>
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Favourite</span>
+            <h3>Pineapple Milkshake</h3>
+            <p>Creamy, tropical milkshake made with fresh pineapple</p>
+          </div>
+        </div>
+        <!-- Food -->
+        <div class="menu-card" data-category="food">
+          <div class="menu-img" style="background: linear-gradient(135deg, #2a1a0a, #4a2a0a);">
+            <span class="menu-emoji">🐟</span>
+          </div>
+          <div class="menu-info">
+            <span class="menu-tag">Chef's Pick</span>
+            <h3>Grilled Fish & Chips</h3>
+            <p>Perfectly grilled fish with golden crispy chips</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOUNGE EXPERIENCE -->
+  <section class="lounge">
+    <div class="container">
+      <div class="lounge-grid">
+        <div class="lounge-text">
+          <div class="section-tag">The Experience</div>
+          <h2 class="section-title">More Than Just<br/>a <em>Restaurant</em></h2>
+          <p>Step into a world where ambience meets excellence. Our outdoor lounge is designed for those who appreciate the finer things — soft music, great company, and an atmosphere that lets you truly breathe.</p>
+          <div class="lounge-features">
+            <div class="lounge-feat"><div class="lf-icon">🌿</div><div><h4>Outdoor Lounge</h4><p>Cool open-air seating perfect for relaxed evenings</p></div></div>
+            <div class="lounge-feat"><div class="lf-icon">🎵</div><div><h4>Music & Ambience</h4><p>Carefully curated music to set the perfect mood</p></div></div>
+            <div class="lounge-feat"><div class="lf-icon">🍹</div><div><h4>Premium Cocktails</h4><p>Expert mixologists crafting unforgettable drinks</p></div></div>
+            <div class="lounge-feat"><div class="lf-icon">🌙</div><div><h4>Late Night Vibes</h4><p>Open until 2AM for the night owls</p></div></div>
+          </div>
+        </div>
+        <div class="lounge-visual">
+          <div class="lounge-card lc-main">
+            <div class="lc-content">
+              <span class="lc-icon">🌿</span>
+              <h3>Outdoor Lounge</h3>
+              <p>Relax under the stars</p>
+            </div>
+          </div>
+          <div class="lounge-card lc-sm lc-sm1">
+            <span class="lc-icon-sm">🎵</span>
+            <span>Live Music</span>
+          </div>
+          <div class="lounge-card lc-sm lc-sm2">
+            <span class="lc-icon-sm">🕑</span>
+            <span>Open Till 2AM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">Gallery</div>
+        <h2 class="section-title">A Peek Inside <em>Breathe</em></h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gi-large" style="background: linear-gradient(135deg, #1a1a0a, #2a2a0a)"><span class="gi-icon">🍸</span><div class="gi-label">Cocktail Bar</div></div>
+        <div class="gallery-item" style="background: linear-gradient(135deg, #0a1a0a, #0a2a0a)"><span class="gi-icon">🌿</span><div class="gi-label">Outdoor Lounge</div></div>
+        <div class="gallery-item" style="background: linear-gradient(135deg, #1a0a0a, #2a0a0a)"><span class="gi-icon">🐟</span><div class="gi-label">Grilled Specialties</div></div>
+        <div class="gallery-item" style="background: linear-gradient(135deg, #0a0a1a, #0a0a2a)"><span class="gi-icon">🎵</span><div class="gi-label">Night Ambience</div></div>
+        <div class="gallery-item gi-wide" style="background: linear-gradient(135deg, #1a1a1a, #2a2a1a)"><span class="gi-icon">🍽️</span><div class="gi-label">Restaurant Interior</div></div>
+        <div class="gallery-item" style="background: linear-gradient(135deg, #1a0a1a, #2a0a2a)"><span class="gi-icon">🥤</span><div class="gi-label">Fresh Drinks</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">Reviews</div>
+        <h2 class="section-title">What Our <em>Guests</em> Say</h2>
+        <div class="rating-summary">
+          <div class="rating-big">4.3</div>
+          <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+          <div class="rating-count">34 Reviews on Google</div>
+        </div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p>"My experience here was something else. I enjoyed the food, drinks, customer service and the entire atmosphere. Will definitely be coming back!"</p>
+          <div class="reviewer"><div class="reviewer-avatar">A</div><div><strong>Adaeze O.</strong><span>Google Review</span></div></div>
+        </div>
+        <div class="review-card featured">
+          <div class="review-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Very beautiful ambience with soft music. Amazing outdoor lounge — perfect for a relaxed evening with friends and great drinks."</p>
+          <div class="reviewer"><div class="reviewer-avatar">C</div><div><strong>Chukwuemeka N.</strong><span>Google Review</span></div></div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">⭐⭐⭐⭐</div>
+          <p>"Great place for a night out in Enugu. The cocktails are amazing and the staff are very friendly. The outdoor area is lovely."</p>
+          <div class="reviewer"><div class="reviewer-avatar">U</div><div><strong>Ugochi M.</strong><span>Google Review</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="location">
+    <div class="container">
+      <div class="location-grid">
+        <div class="location-info">
+          <div class="section-tag">Find Us</div>
+          <h2 class="section-title">Visit <em>Breathe</em><br/>in Enugu</h2>
+          <div class="location-details">
+            <div class="loc-item"><span class="loc-icon">📍</span><div><strong>Address</strong><p>CGVH+92H, Independence Ave<br/>Independence Layout, Enugu</p></div></div>
+            <div class="loc-item"><span class="loc-icon">📞</span><div><strong>Phone</strong><p>0907 253 9283</p></div></div>
+            <div class="loc-item"><span class="loc-icon">🕑</span><div><strong>Hours</strong><p>Open Now · Closes 2AM</p></div></div>
+          </div>
+          <div class="location-btns">
+            <a href="https://maps.google.com/?q=Breathe+Restaurant+Lounge+Independence+Layout+Enugu" target="_blank" class="btn-primary">Get Directions</a>
+            <a href="tel:09072539283" class="btn-outline">Call Restaurant</a>
+          </div>
+        </div>
+        <div class="map-placeholder">
+          <div class="map-inner">
+            <span class="map-pin">📍</span>
+            <h3>Breathe Restaurant & Lounge</h3>
+            <p>Independence Layout, Enugu</p>
+            <a href="https://maps.google.com/?q=Independence+Layout+Enugu" target="_blank" class="map-link">Open in Google Maps →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / RESERVATION -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">Reservations</div>
+        <h2 class="section-title">Reserve Your <em>Table</em></h2>
+        <p class="section-desc">Book ahead and we'll have everything ready for your perfect evening</p>
+      </div>
+      <div class="contact-grid">
+        <form class="reservation-form" id="reservationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="e.g. Adaeze Johnson" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="e.g. 0803 000 0000" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Date</label>
+              <input type="date" required />
+            </div>
+            <div class="form-group">
+              <label>Number of Guests</label>
+              <select>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3-4 Guests</option>
+                <option>5-6 Guests</option>
+                <option>7+ Guests</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Special Requests</label>
+            <textarea placeholder="Any special requests or dietary requirements?" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">Confirm Reservation</button>
+        </form>
+        <div class="contact-aside">
+          <div class="contact-card">
+            <h3>Prefer to call?</h3>
+            <a href="tel:09072539283" class="contact-phone">📞 0907 253 9283</a>
+            <p>We're available to take your reservation directly over the phone.</p>
+          </div>
+          <a href="https://wa.me/2349072539283" target="_blank" class="whatsapp-card">
+            <span class="wa-icon">💬</span>
+            <div>
+              <strong>WhatsApp Us</strong>
+              <p>Quick reply guaranteed</p>
+            </div>
+          </a>
+          <div class="hours-card">
+            <h4>Opening Hours</h4>
+            <div class="hours-row"><span>Monday – Sunday</span><span class="open-badge">Open Now</span></div>
+            <div class="hours-time">Closes at 2:00 AM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Looking for a Place to<br/><em>Relax in Enugu?</em></h2>
+      <p>Come for the food, stay for the experience.</p>
+      <div class="cta-buttons">
+        <a href="#contact" class="btn-primary">Reserve Table</a>
+        <a href="tel:09072539283" class="btn-outline">Call Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">Breathe</div>
+          <p>Restaurant & Lounge</p>
+          <p class="footer-tagline">Where every breath feels luxurious.</p>
+          <div class="social-icons">
+            <a href="https://web.facebook.com/people/Breatherestolounge/100093203496146/" target="_blank" class="social-icon" aria-label="Facebook">f</a>
+            <a href="https://www.instagram.com/breathe.resto.lounge/" target="_blank" class="social-icon" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <p>📍 Independence Ave, Independence Layout, Enugu</p>
+          <p>📞 <a href="tel:09072539283">0907 253 9283</a></p>
+          <p>🕑 Open · Closes 2AM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Breathe Restaurant & Lounge. All rights reserved.</p>
+        <p class="footer-credit">Independence Layout, Enugu, Nigeria</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a href="https://wa.me/2349072539283" target="_blank" class="float-whatsapp" aria-label="WhatsApp">💬</a>
+  <a href="tel:09072539283" class="float-call" aria-label="Call">📞</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
